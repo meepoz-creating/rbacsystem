@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moderator Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <span class="badge">Role: Moderator</span>
+        <h2>Moderator Dashboard</h2>
+        <p>Welcome, <strong id="user-display"></strong>. You can review and moderate content.</p>
+        <ul>
+            <li>Approve or remove flagged posts</li>
+            <li>Mute or warn rule-breaking users</li>
+        </ul>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script>
+        protectRoute("moderator");
+    </script>
+</body>
+</html>

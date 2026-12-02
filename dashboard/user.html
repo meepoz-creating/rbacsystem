@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <span class="badge">Role: Standard User</span>
+        <h2>User Dashboard</h2>
+        <p>Welcome, <strong id="user-display"></strong>. You have standard user access.</p>
+        <ul>
+            <li>View and edit your profile</li>
+            <li>Create new posts</li>
+        </ul>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script>
+        protectRoute("user");
+    </script>
+</body>
+</html>

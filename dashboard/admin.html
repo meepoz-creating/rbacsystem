@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <span class="badge">Role: Administrator</span>
+        <h2>Admin Dashboard</h2>
+        <p>Welcome, <strong id="user-display"></strong>. You have full system control.</p>
+        <ul>
+            <li>Manage user accounts & roles</li>
+            <li>System configuration & security logs</li>
+        </ul>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script>
+        protectRoute("admin");
+    </script>
+</body>
+</html>
